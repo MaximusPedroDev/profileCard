@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../imgs/background.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.app{
+    width: 538px;
+    height: 717px;
+    border-radius: 50px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 12px 0px 0px #1f1d4f;
+}
+
+.appWrapContent{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.appLogo{
+    width: 40px;
+    height: 40px;
+    padding: 22px ;
+}
+.appProfile{
+    width: 200px;
+    height: 200px;
+    margin-bottom: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+
+  /* --- O TRUQUE ESTÁ AQUI --- */
+  /* Sintaxe: drop-shadow(Offset-X Offset-Y Blur Cor) */
+  /* Usamos BLUR = 0 para criar a borda/sombra RÍGIDA */
+    filter: drop-shadow(12px 0px 0px #facc15);
+    
+}
+
+.appContent{
+    width: 430;
+    height: 187;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 26px;
+    margin-bottom: 23px;
+}
+.appContentHeader{
+    width: 275px;
+    height: 73px;
+    margin-bottom: 26px;
+}
+.appContentHeader>h1{
+    font-weight: bold;
+    font-size: 35px;
+}
+.appContentHeader>span{
+    font-size: 23px;
+}
+.appContentText{
+    width: 430px;
+    height: 88px;
+    font-size: 20px;
+}
+.appEmail{
+    width: 275px;
+    height: 44px;
+    padding: 10px 0;
+    background-color: #26235C;
+    border-radius: 10px;
+    margin-bottom: 34px;
+}
+.appEmail > span{
+    color: #FFFFFF;
+}
+.appSocial{
+    width: 408px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
